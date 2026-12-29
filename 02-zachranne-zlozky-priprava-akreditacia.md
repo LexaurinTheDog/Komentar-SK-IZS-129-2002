@@ -326,6 +326,11 @@ Výdavky na náhrady sú výdavkami integrovaného záchranného systému financ
 
 Príklad: Pri zásahu sa poškodí súkromné vozidlo poskytnuté ako vecné plnenie. Majiteľ si uplatní náhradu na okresnom úrade v sídle kraja; ak sa preukáže, že zásah vyvolala havária spôsobená konkrétnym vodičom, úrad si náklady môže regresne vymáhať od zodpovednej osoby.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžo/38/2015](https://obcan.justice.sk/content/public/item/65a214df-a1a9-46fa-a535-4471c6739716) — 25. 5. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžo-38-2015.md)
+  > „Odvolací súd sa stotožňuje s názorom krajského súdu, že “jedinou rozhodujúcou skutočnosťou je to, či k poskytnutiu vecného plnenia došlo pri zásahu zložiek integrovaného záchranného systému, čo v danom prípade bolo splnené a keďže došlo pri tomto zásahu ku škode, na jej náhradu majú žalobcovia právo. Len taký výklad zodpovedá právnemu štátu a dodržaniu princípu právnej istoty a spravodlivosti“. Podľa odvolacieho súdu výklad zákona žalovaným, ako aj správnym orgánom prvého stupňa je v rozpore s účelom ustanovenia § 15 ods. 1 zákona č. 129/2002 Z.z. o integrovanom záchrannom systéme, ako aj v rozpore so základnými pravidlami správneho konania.“
+
 ### § 16 — Odborná príprava
 
 **Znenie predpisu:**
